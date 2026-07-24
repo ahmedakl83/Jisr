@@ -1,0 +1,11 @@
+{
+  "frontend": {
+    "port": 5173,
+    "description": "Vite development server"
+  },
+  "backend": {
+    "port": 8001,
+    "description": "Laravel API server"
+  },
+  "note": "هذه هي البورتات الافتراضية للمشروع. لا تقم بتغييرها إلا إذا كانت محجوزة."
+}
